@@ -1,1 +1,14 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/ZdtB03x8)
+# Secure Blog Backend
+
+This is a Node.js/Express backend with:
+- MongoDB Atlas connection
+- HTTPS with SSL
+- JWT authentication (register/login)
+- Protected routes
+
+## 🚀 Setup
+
+1. Clone project
+   ```bash
+   git clone <repo-url>
+   cd Backend
